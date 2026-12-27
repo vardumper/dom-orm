@@ -45,6 +45,10 @@ benchmarks/
 /demos/blog/storage/data.xml.seed
 /demos/blog/storage/reset-timestamp
 
+# --- Docs build artifacts (VitePress) ---
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
 # --- Blog post build artifacts ---
 blog-post-dom-orm.html
 blog-post-dom-orm.md
