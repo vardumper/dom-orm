@@ -8,7 +8,19 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Full per-release details (with commit links) are available on the
 [GitHub releases page](https://github.com/vardumper/dom-orm/releases).
 
-## [Unreleased]
+## [1.5.8](https://github.com/vardumper/dom-orm/releases/tag/v1.5.8) - 2026-12-27
+
+### Fixed
+
+- PHP 8.3 was unusable: the lockfile was resolved against a `config.platform.php`
+  of 8.4.0, pulling in 8.4-only packages (`symfony/string` 8.x, Doctrine 3.x)
+  and generating a platform check that fatal-errored on PHP 8.3 before any
+  code ran. The platform override is now 8.3.0 and the affected packages are
+  resolved to 8.3-compatible versions.
+- CI: `composer install` no longer runs the git-hooks `post-install-cmd`
+  script (it loads the autoloader and trips the platform check on older PHP);
+  PHPMD and ECS pre-existing violations fixed so the static-analysis gate is
+  green.
 
 ### Added
 
