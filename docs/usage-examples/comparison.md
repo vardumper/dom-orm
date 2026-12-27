@@ -76,7 +76,7 @@ better than DOM-ORM:
 Where DOM-ORM differs:
 
 - **Data format:** XML, not JSON. The single document is human-readable,
-  diffable, versionable in Git, and queryable with XPath/XSLT — the
+  diffable, versionable in Git, and queryable with PHP, XPath and XSLT — the
   [virtual filesystem demo](https://github.com/vardumper/dom-orm/tree/main/demos/virtual-filesystem)
   renders directly from the XML with XSLT.
 - **ORM semantics:** typed `#[Fragment]` fields denormalize to real PHP
