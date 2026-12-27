@@ -13,7 +13,6 @@ declare(strict_types=1);
  *
  * Loaded by Hydrator::loadFunctions().
  */
-
 if (!\function_exists('dom_orm_hydrator_cast')) {
     /**
      * Cast a string to int/float/bool when $type demands it; return as-is otherwise.

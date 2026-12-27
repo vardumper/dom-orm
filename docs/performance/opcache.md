@@ -1,12 +1,12 @@
 # Opcache & Cold Lookups
 
-The benchmark model for the performance comparison (data in `benchmarks/compare/`)
+The benchmark model for the performance comparison (reproducible harness: `tests/Benchmark/` and `php dom-orm perf`)
 is a **cold per-request** measurement: every query runs in a fresh PHP process, so every
 run pays disk read + compile for the cache files. A real web deployment
 (php-fpm / Apache) is different: **opcache persists across requests**, so only
 the first request after a deploy/restart is cold — every later request serves
 the compiled cache files from shared memory. The benchmark suite measures both
-models (see the `opcache-warm` rows in `benchmarks/compare/analysis/`).
+models (see the `opcache-warm` rows in the [performance table](/performance/#measured-performance-5k-50k-records)).
 
 This page explains how to configure opcache so the warm path works correctly,
 and what it does and does not fix.
@@ -54,7 +54,7 @@ same shape as the databases, and at 50K faster than Doctrine+MariaDB (3.4 ms)
 and Doctrine+PostgreSQL (9.0 ms); only SQLite is quicker (0.36 ms). `findAll()`
 is still allocation-bound (the payload array is rebuilt per request — caveat 1),
 so it improves only ~1.3× through the chunked cache; `findAllLazy()` sidesteps
-the materialization entirely. Full data: `benchmarks/compare/analysis/`.
+the materialization entirely. Full data: see the [performance table](/performance/#measured-performance-5k-50k-records).
 
 ## Recommended settings
 
@@ -132,17 +132,11 @@ inheritance — which is exactly how php-fpm workers share it (all workers are
 forked from the master, which initialized opcache).
 
 The correct proof is a parent that compiles the file and forks children — the
-children must see the parent's opcodes and the hit counter must climb:
-
-```bash
-# benchmarks/compare/opcache-forktest.php (parent compiles, forks 3 children)
-php -d opcache.enable_cli=1 -d opcache.memory_consumption=256 \
-    -d opcache.validate_timestamps=1 -d opcache.revalidate_freq=0 \
-    benchmarks/compare/opcache-forktest.php
-# → child 0: hits=1
-# → child 1: hits=2
-# → child 2: hits=3
-```
+children must see the parent's opcodes and the hit counter must climb. In
+practice: a small script that `require`s a cache file, then `pcntl_fork()`s
+three children, each printing `opcache_get_status()` hits — expected output
+`child 0: hits=1`, `child 1: hits=2`, `child 2: hits=3` when run with
+`opcache.enable_cli=1`.
 
 To inspect the entry in the current process (e.g. inside `warm-cache` output),
 use `opcache_get_status(true)` after the `require` — the per-script map gives

@@ -57,7 +57,7 @@ final class ChunkStore
      */
     public static function shardFor(string $id): string
     {
-        return \str_pad(\dechex(\crc32($id) & 0xff), 2, '0', \STR_PAD_LEFT);
+        return \str_pad(\dechex(\crc32($id) & 0xFF), 2, '0', \STR_PAD_LEFT);
     }
 
     /**

@@ -7,7 +7,9 @@ DOM-ORM can actually be faster than a regular database because it operates as an
 
 Benchmarked against SQLite (raw PDO), PostgreSQL and MariaDB (Doctrine ORM)
 with identical rows, a fresh PHP process per request, 30 iterations, medians.
-Full data, charts and analysis: `benchmarks/compare/analysis/`.
+The numbers below are from the cross-engine comparison run; the in-repo
+harness you can run yourself is `tests/Benchmark/` (time-budget gates) plus
+`php dom-orm perf` (write times, memory, and read latency for your own data).
 
 Two request models matter:
 

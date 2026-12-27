@@ -4,7 +4,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   base: '/dom-orm/',
   title: "DOM-ORM",
-  description: "Using a standardized XML tree structure to store data objects in a Doctrine-like ORM fashion.",
+  description: "Flat-file XML database and ORM for PHP. Stores settings and tree-structured data without a database server.",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
@@ -15,6 +15,14 @@ export default defineConfig({
 
     sidebar: [
       { text: 'Get started', link: '/get-started' },
+      {
+        text: 'Guides',
+        items: [
+          { text: 'Plugin settings', link: '/guides/plugin-settings' },
+          { text: 'Page-builder block tree', link: '/guides/page-builder-block-tree' },
+          { text: 'Comparison', link: '/usage-examples/comparison' },
+        ]
+      },
       {
         text: 'Relationships',
         items: [

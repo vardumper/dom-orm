@@ -1,7 +1,8 @@
 {
   "name": "vardumper/dom-orm",
-  "description": "DOMDocument Object Relational Mapper (ORM)",
+  "description": "Flat-file XML database and ORM for PHP. Stores settings and tree-structured data without a database server.",
   "license": "MIT",
+  "keywords": ["flat-file", "xml database", "embedded database", "no database", "settings storage", "tree", "page builder", "cms"],
   "support": {
         "docs": "https://vardumper.github.io/dom-orm/",
         "source": "https://github.com/vardumper/dom-orm",
@@ -18,9 +19,9 @@
     "ext-xml": "*",
     "ramsey/uuid": "^3.0 || ^4.10",
     "ramsey/collection": "^2.1.1",
-    "symfony/serializer": "^5.4 || ^6.4 || ^7.4.26 || ^8.1.8",
+    "symfony/serializer": "^5.4 || ^6.4 || ^7.4.27 || ^8.1.8",
     "league/flysystem": "^2.0|^3.36",
-    "symfony/yaml": "^5.4 || ^6.4 || ^7.4.26 || ^8.1.8",
+    "symfony/yaml": "^5.4 || ^6.4 || ^7.4.27 || ^8.1.8",
     "mnapoli/silly": "^1.10.1",
     "league/config": "^1.2",
     "czproject/git-php": "^4.7"
@@ -28,16 +29,16 @@
   "require-dev": {
     "pestphp/pest": "^4.7.8",
     "phpunit/phpunit": "^12.5.33",
-    "phpstan/phpstan": "^2.4.0",
+    "phpstan/phpstan": "^2.4.1",
     "friendsofphp/php-cs-fixer": "^3.95.33",
-    "symplify/easy-coding-standard": "^12.6.2",
+    "symplify/easy-coding-standard": "^13.3.28",
     "brainmaestro/composer-git-hooks": "@dev",
     "rector/swiss-knife": "^2.7.0",
     "phpmd/phpmd": "^2.15",
     "fakerphp/faker": "^1.24.1",
     "doctrine/orm": "^3.8.0",
-    "symfony/cache": "^6.4|^7.4.26",
-    "symfony/var-exporter": "^6.4|^7.4.22"
+    "symfony/cache": "^6.4|^7.4.27",
+    "symfony/var-exporter": "^6.4|^7.4.27"
   },
   "autoload": {
     "psr-4": {

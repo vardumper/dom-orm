@@ -13,13 +13,13 @@
     <a href="https://dtrack.erikpoehler.us/projects/4e028df9-0be3-4c3d-b383-7b1468262c27"><img src="https://dtrack.erikpoehler.us/api/v1/badge/vulns/project/4e028df9-0be3-4c3d-b383-7b1468262c27?apiKey=odt_nG83W_EAcQZkk6b5KqknIVoK8nfNjSz38Ompnn" ></a>
 </p>
 
-DOM ORM is a lightweight, zero-setup, XML-based persistence layer for small to medium size datasets in PHP projects. It stores entities in a single XML document, allowing you to use relational data without the need to install a database server or driver.
+Flat-file XML database and ORM for PHP. Stores settings and tree-structured data without a database server.
 
 ## Features
 
 - A PHP-native object-relational-mapper - without the need of a database.
 - It operates mainly in-memory to reduce file reads/writes as much as possible.
-- For small datasets (<100K), it beats all Doctrine ORM drivers (MariaDB, MySQL, Postgres, SQLite, etc.) in find by ID lookups.
+- With OPcache warm, for small datasets (<100K), cached find-by-ID lookups beat all Doctrine ORM drivers (MariaDB, MySQL, Postgres, SQLite, etc.) — see [Performance](docs/performance/index.md).
 - Very Lightweight, zero-setup persistence — entities live in a single XML file, the single source of truth.
 - In-Memory (process runtime), Local file and Remote Storage via Flysystem (S3, Azure, Google Cloud, (S)FTP).
 - Relationships: one-to-one, one-to-many, many-to-one, and many-to-many.
@@ -28,6 +28,26 @@ DOM ORM is a lightweight, zero-setup, XML-based persistence layer for small to m
 - Field-level AES-256-GCM encryption via `#[Sensitive]`, with searchable HMAC hashes.
 - Export to JSON, YAML, and XML.
 - Works with PHP 8.3, 8.4, 8.5 and 8.6
+
+## When not to use this
+
+- **More than ~100K records.** The whole dataset lives in one XML document
+  that is parsed into memory on write; the tested ceiling is ~100K records.
+  Beyond that, use SQLite or a server database.
+- **Multi-process or multi-host write workloads.** Writes are serialized by
+  a local `flock()` lock on the storage file. That is safe on one host with
+  the local adapter, and not a distributed lock — remote adapters are
+  last-write-wins unless you add external coordination. See
+  [Concurrency](docs/features/concurrency.md).
+- **Transactions, foreign-key integrity, or complex joins.** There are no
+  transactions; relationships are tree position, not keys enforced by an
+  engine.
+- **PHP < 8.3**, or environments where you cannot write cache files (the
+  default `auto` hydrator may write `<location>/generated` cache files;
+  use `hydrator: reflection` for zero disk writes).
+
+See the [comparison page](docs/usage-examples/comparison.md) for an honest
+DOM-ORM vs SQLite / JSON / Doctrine breakdown.
 
 ## Installation
 

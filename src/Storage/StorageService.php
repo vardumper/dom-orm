@@ -11,7 +11,7 @@ class StorageService
     /**
      * @var resource|null
      */
-    private $lockHandle = null;
+    private $lockHandle;
 
     /**
      * Resolved local directory of the underlying adapter (null for non-local

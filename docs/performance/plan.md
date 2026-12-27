@@ -1,5 +1,9 @@
 # DOM-ORM Performance Plan
 
+> Historical record: the `benchmarks/compare/` harness paths below were the
+> working layout during this workstream. The current in-repo harness is
+> `tests/Benchmark/` plus `php dom-orm perf`.
+
 **Status:** Complete. Scope + target confirmed (Q1–Q12). Implementation order:
 baseline → compiled hydrator → Phase 2 → Phase 3 → Phase 5. All in-scope workstreams
 (A–D) are done; the `findAll()` 3× gate was re-scoped to ~1.3× (Q12) as it is

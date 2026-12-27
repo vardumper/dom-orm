@@ -10,8 +10,9 @@ use League\Flysystem\Local\LocalFilesystemAdapter;
 
 /** --------------------------------------------------------------------------- */
 /** Inline entity — only exists for the perf run, lives alongside the command. */
-/** --------------------------------------------------------------------------- */
-
+/**
+ * ---------------------------------------------------------------------------
+ */
 #[Item(entityType: 'perf_user')]
 class PerfUser extends AbstractEntity
 {
@@ -72,8 +73,9 @@ class PerfUser extends AbstractEntity
 
 /** --------------------------------------------------------------------------- */
 /** Repository — thin wrapper so EntityRepository can resolve PerfUser. */
-/** --------------------------------------------------------------------------- */
-
+/**
+ * ---------------------------------------------------------------------------
+ */
 class PerfUserRepository extends EntityRepository
 {
     public function __construct()
@@ -84,8 +86,9 @@ class PerfUserRepository extends EntityRepository
 
 /** --------------------------------------------------------------------------- */
 /** Helper trait for a self-contained manager inside the command. */
-/** --------------------------------------------------------------------------- */
-
+/**
+ * ---------------------------------------------------------------------------
+ */
 class PerfManager
 {
     use EntityManagerTrait;
@@ -116,8 +119,9 @@ class PerfManager
 
 /** --------------------------------------------------------------------------- */
 /** The command itself. */
-/** --------------------------------------------------------------------------- */
-
+/**
+ * ---------------------------------------------------------------------------
+ */
 class Perf
 {
     /**

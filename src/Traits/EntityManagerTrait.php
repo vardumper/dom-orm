@@ -294,7 +294,7 @@ trait EntityManagerTrait
 
     /**
      * Attempts to create a parent group node from a simple XPath pattern.
-     * Supports the common form: //group[@type="VALUE"] or //group[@type='VALUE']
+     * Supports the common form: //group[@var="VALUE"] or //group[@var='VALUE']
      */
     private function createGroupFromXPath(string $xpath): ?\DOMElement
     {

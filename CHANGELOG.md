@@ -8,6 +8,30 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Full per-release details (with commit links) are available on the
 [GitHub releases page](https://github.com/vardumper/dom-orm/releases).
 
+## [Unreleased]
+
+### Added
+
+- Two new runnable, CI-verified guides: plugin settings
+  (`examples/plugin-settings-example.php`) and a self-nesting page-builder
+  block tree four levels deep (`examples/page-builder-block-tree-example.php`),
+  with docs pages under `docs/guides/`.
+- Honest comparison page (`docs/usage-examples/comparison.md`): DOM-ORM vs
+  SQLite, JSON files, and Doctrine, including a "When not to use this"
+  section (also added to the README and the docs home page).
+- `llms.txt` served from the docs site only (`docs/public/llms.txt`).
+- Laravel Boost skill (`resources/boost/skills/dom-orm/SKILL.md`) teaching
+  only patterns verified by the CI example scripts.
+
+### Changed
+
+- One description everywhere: "Flat-file XML database and ORM for PHP. Stores
+  settings and tree-structured data without a database server." (composer,
+  README, docs). Composer keywords added (8).
+- README speed claim qualified with the OPcache precondition.
+- Performance docs repointed from the nonexistent `benchmarks/compare/`
+  directory to the in-repo harness: `tests/Benchmark/` and `php dom-orm perf`.
+
 ## [1.5.7](https://github.com/vardumper/dom-orm/releases/tag/v1.5.7) - 2026-12-27
 
 ### Fixed

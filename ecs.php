@@ -1,12 +1,12 @@
 <?php
 
 declare(strict_types=1);
+
 /**
  * /ecs.php
  *
  * Configuration for `EasyCodingStandard` tool.
  *
- * @author TLe, Tarmo Leppänen <tarmo.leppanen@pinja.com>
  * @see https://raw.githubusercontent.com/tarlepp/symfony-flex-backend/master/ecs.php
  */
 

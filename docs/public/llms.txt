@@ -1,0 +1,25 @@
+# DOM-ORM
+
+> Flat-file XML database and ORM for PHP. Stores settings and tree-structured data without a database server.
+
+DOM-ORM persists PHP entities in a single XML document using Doctrine-shaped APIs (`persist()`, repositories, `findBy()`). Requires PHP 8.3+. All dependencies are mandatory (Symfony Serializer, League Flysystem/Config, Ramsey UUID/Collection). Performance claims require OPcache; the tested dataset ceiling is ~100K records; writes are serialized by a local `flock()` lock (no transactions, no distributed locking).
+
+## Guides
+
+- [Plugin settings](https://vardumper.github.io/dom-orm/guides/plugin-settings.html): typed `#[Fragment]` fields, stable-ID upsert, CDATA-safe round-trip.
+- [Page-builder block tree](https://vardumper.github.io/dom-orm/guides/page-builder-block-tree.html): self-nesting `#[Group]` entities, one `persist()` for the whole tree.
+- [Comparison](https://vardumper.github.io/dom-orm/usage-examples/comparison.html): honest DOM-ORM vs SQLite, JSON files, and Doctrine breakdown, including when not to use DOM-ORM.
+
+## Core documentation
+
+- [Get started](https://vardumper.github.io/dom-orm/get-started.html): installation, config (`config/dom-orm.php`, auto-loaded from cwd), in-memory adapter.
+- [Relationships](https://vardumper.github.io/dom-orm/relationships.html): one-to-one, one-to-many, many-to-one, many-to-many.
+- [Performance](https://vardumper.github.io/dom-orm/performance.html): measured 5K–50K records; harness in `tests/Benchmark/` and `php dom-orm perf`.
+- [Concurrency](https://vardumper.github.io/dom-orm/features/concurrency.html): local `flock()` locking, remote-adapter caveats.
+- [Laravel](https://vardumper.github.io/dom-orm/frameworks/laravel.html): framework-agnostic integration via `EntityManagerTrait`.
+
+## Source
+
+- GitHub: https://github.com/vardumper/dom-orm
+- Packagist: https://packagist.org/packages/vardumper/dom-orm
+- Runnable, CI-verified examples: `examples/tag-example.php`, `examples/plugin-settings-example.php`, `examples/page-builder-block-tree-example.php`

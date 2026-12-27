@@ -511,7 +511,6 @@ final class QueryCache
         /** Determine the candidate ID set via the inverted index. */
         /** Start with null = "all IDs" and narrow down with each criterion. */
         $candidateIds = null; /** null means "not yet restricted" */
-
         $idx = $typeData['__idx'];
 
         foreach ($criteria as $field => $value) {

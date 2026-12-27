@@ -1,5 +1,9 @@
 # Performance Roadmap
 
+> Historical record: the `benchmarks/compare/` harness paths below were the
+> working layout during this workstream. The current in-repo harness is
+> `tests/Benchmark/` plus `php dom-orm perf`.
+
 DOM-ORM's read path is benchmarked against real databases (SQLite, Doctrine + PostgreSQL,
 Doctrine + MariaDB) using a **cold per-request model**: every measured query runs in a fresh
 PHP process (fresh file load / DB connection / EntityManager), 30 iterations, medians.
