@@ -8,9 +8,9 @@
         <img src="https://img.shields.io/packagist/dt/vardumper/dom-orm" alt="Total Downloads" />
     </a>
     <img src="https://img.shields.io/badge/license-mit-red" alt="License" />
-    <img src="https://img.shields.io/badge/unit%20tests-passing-green?style=flat&amp;color=%234c1" style="max-width: 100%;">
+    <a href="https://github.com/vardumper/dom-orm/actions/workflows/ci.yaml"><img src="https://github.com/vardumper/dom-orm/actions/workflows/ci.yaml/badge.svg" alt="CI" style="max-width: 100%;"></a>
     <img src="https://raw.githubusercontent.com/vardumper/dom-orm/refs/heads/main/coverage.svg">
-    <a href="https://dtrack.erikpoehler.us/projects/4e028df9-0be3-4c3d-b383-7b1468262c27"><img src="https://dtrack.erikpoehler.us/api/v1/badge/vulns/project/4e028df9-0be3-4c3d-b383-7b1468262c27_EAcQZkk6b5KqknIVoK8nfNjSz38Ompnn" ></a>
+    <a href="https://dtrack.erikpoehler.us/projects/4e028df9-0be3-4c3d-b383-7b1468262c27"><img src="https://dtrack.erikpoehler.us/api/v1/badge/vulns/project/4e028df9-0be3-4c3d-b383-7b1468262c27" ></a>
 </p>
 
 Flat-file XML database and ORM for PHP. Stores settings and tree-structured data without a database server.

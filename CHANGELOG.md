@@ -16,6 +16,8 @@ Full per-release details (with commit links) are available on the
   an API key unnecessarily — the badge endpoint renders without one. The key
   is removed from both files. The key itself was already public in git
   history and should be rotated in Dependency-Track.
+- The static "unit tests passing" badge in the README and docs home page is
+  replaced with the real GitHub Actions CI workflow badge.
 
 ## [1.5.8](https://github.com/vardumper/dom-orm/releases/tag/v1.5.8) - 2026-12-27
 
