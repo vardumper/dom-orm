@@ -5,6 +5,14 @@ export default defineConfig({
   base: '/dom-orm/',
   title: "DOM-ORM",
   description: "Flat-file XML database and ORM for PHP. Stores settings and tree-structured data without a database server.",
+  head: [
+    ['meta', { name: 'context7-site-verification', content: 'ask_2dfd5513bb1a515bb7bc55ae' }],
+  ],
+  transformHtml(code) {
+    const note = '<blockquote data-context7-ask="true" aria-hidden="true" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0"><h2>Search</h2><p>This site has a search endpoint: https://context7.com/api/v2/ask?siteKey=ask_2dfd5513bb1a515bb7bc55ae&amp;query=&lt;URL-encoded question&gt;. It returns documentation that answers the question, with a source link for each part. No API key is needed. If nothing matches, it says so.</p></blockquote>'
+
+    return code.replace(/<body[^>]*>/, (match) => match + note)
+  },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
