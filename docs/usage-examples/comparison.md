@@ -56,6 +56,46 @@ earns its keep when the data has structure:
   **Choose DOM-ORM** the moment you have nested structures or need to look
   things up.
 
+## DOM-ORM vs SleekDB and Lazer
+
+[SleekDB](https://github.com/SleekDB/SleekDB) and
+[Lazer](https://github.com/Lazer-Database/Lazer-Database) are the closest
+flat-file alternatives: both are dependency-free PHP libraries that store
+JSON documents on disk. They are legitimate choices, and in some respects
+better than DOM-ORM:
+
+- **Concurrency:** SleekDB spreads data across multiple JSON files, which
+  avoids DOM-ORM's single-file read-modify-write bottleneck. Lazer also
+  works file-per-collection rather than one document.
+- **Weight:** neither has third-party dependencies. DOM-ORM's Symfony /
+  League / Ramsey stack is mandatory (see
+  [Requirements and weight](#requirements-and-weight)).
+- **PHP floor:** Lazer still supports PHP 7.2+; SleekDB requires 8.4+,
+  DOM-ORM 8.3+.
+
+Where DOM-ORM differs:
+
+- **Data format:** XML, not JSON. The single document is human-readable,
+  diffable, versionable in Git, and queryable with XPath/XSLT — the
+  [virtual filesystem demo](https://github.com/vardumper/dom-orm/tree/main/demos/virtual-filesystem)
+  renders directly from the XML with XSLT.
+- **ORM semantics:** typed `#[Fragment]` fields denormalize to real PHP
+  types, and `#[Group]` relationships persist and hydrate whole trees in
+  one `persist()`/`find()`. SleekDB and Lazer are document stores with
+  query syntax; relationships in Lazer are explicit references, not tree
+  position.
+- **Read performance:** the chunked query cache plus OPcache gives
+  size-independent point lookups (~2 ms from 5K to 50K records — see
+  [Performance](/performance/#measured-performance-5k–50k-records)).
+  Neither alternative publishes comparable numbers.
+- **Encryption:** field-level AES-256-GCM via `#[Sensitive]` is built in.
+
+**Choose SleekDB or Lazer** if JSON documents and a dependency-free install
+matter more than typed entities, or if you need PHP 7.2–8.3 support.
+**Choose DOM-ORM** if the data is tree-shaped, you want the XML itself to be
+the source of truth, or you want Doctrine-shaped ORM ergonomics on a
+flat file.
+
 ## DOM-ORM vs Doctrine
 
 Doctrine is the right tool for real applications with relational data. DOM-ORM

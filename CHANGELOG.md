@@ -10,6 +10,13 @@ Full per-release details (with commit links) are available on the
 
 ## [Unreleased]
 
+### Added
+
+- Comparison of DOM-ORM against the flat-file JSON alternatives
+  [SleekDB](https://github.com/SleekDB/SleekDB) and
+  [Lazer](https://github.com/Lazer-Database/Lazer-Database) in the comparison
+  page, with a short Alternatives section in the README.
+
 ### Fixed
 
 - The Dependency-Track badge URLs in the README and docs home page embedded

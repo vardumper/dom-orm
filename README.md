@@ -49,6 +49,14 @@ Flat-file XML database and ORM for PHP. Stores settings and tree-structured data
 See the [comparison page](docs/usage-examples/comparison.md) for an honest
 DOM-ORM vs SQLite / JSON / Doctrine breakdown.
 
+## Alternatives
+
+Flat-file JSON alternatives worth knowing: [SleekDB](https://github.com/SleekDB/SleekDB)
+(multi-file JSON, PHP 8.4+) and [Lazer](https://github.com/Lazer-Database/Lazer-Database)
+(JSON documents, PHP 7.2+). Both are dependency-free; DOM-ORM trades that
+for typed entities, tree-structured relationships, and an XML source of
+truth. See [Comparison](docs/usage-examples/comparison.md#dom-orm-vs-sleekdb-and-lazer).
+
 ## Installation
 
 ```bash
