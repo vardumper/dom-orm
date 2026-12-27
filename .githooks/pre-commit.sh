@@ -195,6 +195,11 @@ if $HAS_PEST; then
     if RUN $PEST tests/Unit --exclude-group=benchmark --exclude-group=external-bin --testdox --colors=always; then
       printf "${GREEN}Unit tests passed${NC}\n"
 
+      if ! php -m | grep -qiE '^(xdebug|pcov)$' && [ -d .php-ext/conf.d ]; then
+        export PHP_INI_SCAN_DIR="$PWD/.php-ext/conf.d"
+        printf "${YELLOW}Coverage driver not loaded — using local .php-ext/conf.d via PHP_INI_SCAN_DIR.${NC}\n"
+      fi
+
       if RUN composer run test:coverage:unit \
         && RUN composer run test:coverage:integration \
         && RUN php bin/merge-clover.php clover.xml clover.unit.xml clover.integration.xml; then

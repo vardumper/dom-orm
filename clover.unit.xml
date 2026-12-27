@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1791188175">
-  <project timestamp="1791188175" name="Clover Coverage">
+<coverage generated="1798377266">
+  <project timestamp="1798377266" name="Clover Coverage">
     <package name="DOM\ORM\Command">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Command/Backup.php">
+      <file name="/home/erik/Sites/dom-orm/src/Command/Backup.php">
         <class name="DOM\ORM\Command\Backup" namespace="DOM\ORM\Command">
           <metrics complexity="2" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="5" coveredstatements="5" elements="6" coveredelements="6"/>
         </class>
@@ -14,7 +14,7 @@
         <line num="17" type="stmt" count="1"/>
         <metrics loc="20" ncloc="20" classes="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="5" coveredstatements="5" elements="6" coveredelements="6"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Command/Cleanup.php">
+      <file name="/home/erik/Sites/dom-orm/src/Command/Cleanup.php">
         <class name="DOM\ORM\Command\Cleanup" namespace="DOM\ORM\Command">
           <metrics complexity="22" methods="3" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="58" coveredstatements="0" elements="61" coveredelements="0"/>
         </class>
@@ -81,7 +81,7 @@
         <line num="143" type="stmt" count="0"/>
         <metrics loc="146" ncloc="114" classes="1" methods="3" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="58" coveredstatements="0" elements="61" coveredelements="0"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Command/Diagnose.php">
+      <file name="/home/erik/Sites/dom-orm/src/Command/Diagnose.php">
         <class name="DOM\ORM\Command\Diagnose" namespace="DOM\ORM\Command">
           <metrics complexity="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
         </class>
@@ -89,7 +89,7 @@
         <line num="10" type="stmt" count="0"/>
         <metrics loc="12" ncloc="12" classes="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Command/Export.php">
+      <file name="/home/erik/Sites/dom-orm/src/Command/Export.php">
         <class name="DOM\ORM\Command\Export" namespace="DOM\ORM\Command">
           <metrics complexity="39" methods="7" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="90" coveredstatements="85" elements="97" coveredelements="87"/>
         </class>
@@ -192,7 +192,7 @@
         <line num="219" type="stmt" count="3"/>
         <metrics loc="222" ncloc="192" classes="1" methods="7" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="90" coveredstatements="85" elements="97" coveredelements="87"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Command/Import.php">
+      <file name="/home/erik/Sites/dom-orm/src/Command/Import.php">
         <class name="DOM\ORM\Command\Import" namespace="DOM\ORM\Command">
           <metrics complexity="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
         </class>
@@ -200,7 +200,7 @@
         <line num="10" type="stmt" count="0"/>
         <metrics loc="12" ncloc="12" classes="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Command/Init.php">
+      <file name="/home/erik/Sites/dom-orm/src/Command/Init.php">
         <class name="DOM\ORM\Command\Init" namespace="DOM\ORM\Command">
           <metrics complexity="5" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="17" coveredstatements="14" elements="18" coveredelements="14"/>
         </class>
@@ -224,7 +224,7 @@
         <line num="35" type="stmt" count="1"/>
         <metrics loc="38" ncloc="38" classes="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="17" coveredstatements="14" elements="18" coveredelements="14"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Command/Migrate.php">
+      <file name="/home/erik/Sites/dom-orm/src/Command/Migrate.php">
         <class name="DOM\ORM\Command\Migrate" namespace="DOM\ORM\Command">
           <metrics complexity="23" methods="3" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="59" coveredstatements="0" elements="62" coveredelements="0"/>
         </class>
@@ -292,7 +292,7 @@
         <line num="142" type="stmt" count="0"/>
         <metrics loc="145" ncloc="115" classes="1" methods="3" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="59" coveredstatements="0" elements="62" coveredelements="0"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Command/Perf.php">
+      <file name="/home/erik/Sites/dom-orm/src/Command/Perf.php">
         <class name="DOM\ORM\Command\PerfUser" namespace="DOM\ORM\Command">
           <metrics complexity="7" methods="7" coveredmethods="7" conditionals="0" coveredconditionals="0" statements="13" coveredstatements="13" elements="20" coveredelements="20"/>
         </class>
@@ -303,7 +303,7 @@
           <metrics complexity="3" methods="3" coveredmethods="3" conditionals="0" coveredconditionals="0" statements="3" coveredstatements="3" elements="6" coveredelements="6"/>
         </class>
         <class name="DOM\ORM\Command\Perf" namespace="DOM\ORM\Command">
-          <metrics complexity="32" methods="5" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="195" coveredstatements="181" elements="200" coveredelements="183"/>
+          <metrics complexity="34" methods="5" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="198" coveredstatements="183" elements="203" coveredelements="185"/>
         </class>
         <line num="27" type="method" name="__construct" visibility="public" complexity="1" crap="1" count="3"/>
         <line num="34" type="stmt" count="3"/>
@@ -333,7 +333,7 @@
         <line num="105" type="stmt" count="2"/>
         <line num="111" type="method" name="insert" visibility="public" complexity="1" crap="1" count="2"/>
         <line num="113" type="stmt" count="2"/>
-        <line num="131" type="method" name="run" visibility="public" complexity="18" crap="18" count="2"/>
+        <line num="131" type="method" name="run" visibility="public" complexity="20" crap="20" count="2"/>
         <line num="136" type="stmt" count="2"/>
         <line num="137" type="stmt" count="0"/>
         <line num="139" type="stmt" count="2"/>
@@ -449,21 +449,18 @@
         <line num="297" type="stmt" count="1"/>
         <line num="300" type="stmt" count="2"/>
         <line num="301" type="stmt" count="2"/>
-        <line num="304" type="stmt" count="2"/>
-        <line num="305" type="stmt" count="1"/>
-        <line num="310" type="stmt" count="2"/>
-        <line num="311" type="stmt" count="0"/>
-        <line num="312" type="stmt" count="2"/>
-        <line num="313" type="stmt" count="2"/>
+        <line num="303" type="stmt" count="2"/>
+        <line num="304" type="stmt" count="0"/>
+        <line num="308" type="stmt" count="2"/>
+        <line num="309" type="stmt" count="1"/>
+        <line num="314" type="stmt" count="2"/>
         <line num="316" type="stmt" count="2"/>
+        <line num="317" type="stmt" count="0"/>
         <line num="318" type="stmt" count="2"/>
         <line num="319" type="stmt" count="2"/>
-        <line num="321" type="stmt" count="2"/>
         <line num="322" type="stmt" count="2"/>
-        <line num="323" type="stmt" count="2"/>
         <line num="324" type="stmt" count="2"/>
         <line num="325" type="stmt" count="2"/>
-        <line num="326" type="stmt" count="2"/>
         <line num="327" type="stmt" count="2"/>
         <line num="328" type="stmt" count="2"/>
         <line num="329" type="stmt" count="2"/>
@@ -492,50 +489,56 @@
         <line num="352" type="stmt" count="2"/>
         <line num="353" type="stmt" count="2"/>
         <line num="354" type="stmt" count="2"/>
-        <line num="363" type="method" name="timedMany" visibility="private" complexity="2" crap="2" count="2"/>
-        <line num="365" type="stmt" count="2"/>
-        <line num="366" type="stmt" count="2"/>
-        <line num="367" type="stmt" count="2"/>
-        <line num="368" type="stmt" count="2"/>
-        <line num="369" type="stmt" count="2"/>
+        <line num="355" type="stmt" count="2"/>
+        <line num="356" type="stmt" count="2"/>
+        <line num="357" type="stmt" count="2"/>
+        <line num="358" type="stmt" count="2"/>
+        <line num="359" type="stmt" count="2"/>
+        <line num="360" type="stmt" count="2"/>
+        <line num="369" type="method" name="timedMany" visibility="private" complexity="2" crap="2" count="2"/>
+        <line num="371" type="stmt" count="2"/>
         <line num="372" type="stmt" count="2"/>
-        <line num="381" type="method" name="stats" visibility="private" complexity="1" crap="1" count="2"/>
-        <line num="383" type="stmt" count="2"/>
-        <line num="384" type="stmt" count="2"/>
-        <line num="386" type="stmt" count="2"/>
-        <line num="387" type="stmt" count="2"/>
-        <line num="388" type="stmt" count="2"/>
+        <line num="373" type="stmt" count="2"/>
+        <line num="374" type="stmt" count="2"/>
+        <line num="375" type="stmt" count="2"/>
+        <line num="378" type="stmt" count="2"/>
+        <line num="387" type="method" name="stats" visibility="private" complexity="1" crap="1" count="2"/>
         <line num="389" type="stmt" count="2"/>
         <line num="390" type="stmt" count="2"/>
-        <line num="391" type="stmt" count="2"/>
         <line num="392" type="stmt" count="2"/>
-        <line num="399" type="method" name="memoryLimitBytes" visibility="private" complexity="7" crap="27.67" count="2"/>
-        <line num="401" type="stmt" count="2"/>
-        <line num="403" type="stmt" count="2"/>
-        <line num="404" type="stmt" count="2"/>
-        <line num="407" type="stmt" count="0"/>
-        <line num="408" type="stmt" count="0"/>
-        <line num="410" type="stmt" count="0"/>
-        <line num="411" type="stmt" count="0"/>
-        <line num="412" type="stmt" count="0"/>
+        <line num="393" type="stmt" count="2"/>
+        <line num="394" type="stmt" count="2"/>
+        <line num="395" type="stmt" count="2"/>
+        <line num="396" type="stmt" count="2"/>
+        <line num="397" type="stmt" count="2"/>
+        <line num="398" type="stmt" count="2"/>
+        <line num="405" type="method" name="memoryLimitBytes" visibility="private" complexity="7" crap="27.67" count="2"/>
+        <line num="407" type="stmt" count="2"/>
+        <line num="409" type="stmt" count="2"/>
+        <line num="410" type="stmt" count="2"/>
         <line num="413" type="stmt" count="0"/>
         <line num="414" type="stmt" count="0"/>
-        <line num="415" type="stmt" count="0"/>
         <line num="416" type="stmt" count="0"/>
-        <line num="419" type="method" name="resetSharedSingletons" visibility="private" complexity="4" crap="4.02" count="2"/>
-        <line num="421" type="stmt" count="2"/>
-        <line num="422" type="stmt" count="2"/>
-        <line num="423" type="stmt" count="2"/>
-        <line num="424" type="stmt" count="2"/>
-        <line num="425" type="stmt" count="2"/>
-        <line num="426" type="stmt" count="2"/>
+        <line num="417" type="stmt" count="0"/>
+        <line num="418" type="stmt" count="0"/>
+        <line num="419" type="stmt" count="0"/>
+        <line num="420" type="stmt" count="0"/>
+        <line num="421" type="stmt" count="0"/>
+        <line num="422" type="stmt" count="0"/>
+        <line num="425" type="method" name="resetSharedSingletons" visibility="private" complexity="4" crap="4.02" count="2"/>
         <line num="427" type="stmt" count="2"/>
         <line num="428" type="stmt" count="2"/>
         <line num="429" type="stmt" count="2"/>
-        <line num="431" type="stmt" count="0"/>
-        <metrics loc="436" ncloc="374" classes="4" methods="16" coveredmethods="13" conditionals="0" coveredconditionals="0" statements="212" coveredstatements="198" elements="228" coveredelements="211"/>
+        <line num="430" type="stmt" count="2"/>
+        <line num="431" type="stmt" count="2"/>
+        <line num="432" type="stmt" count="2"/>
+        <line num="433" type="stmt" count="2"/>
+        <line num="434" type="stmt" count="2"/>
+        <line num="435" type="stmt" count="2"/>
+        <line num="437" type="stmt" count="0"/>
+        <metrics loc="442" ncloc="380" classes="4" methods="16" coveredmethods="13" conditionals="0" coveredconditionals="0" statements="215" coveredstatements="200" elements="231" coveredelements="213"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Command/Validate.php">
+      <file name="/home/erik/Sites/dom-orm/src/Command/Validate.php">
         <class name="DOM\ORM\Command\Validate" namespace="DOM\ORM\Command">
           <metrics complexity="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
         </class>
@@ -545,7 +548,7 @@
       </file>
     </package>
     <package name="DOM\ORM\Encryption">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Encryption/EncryptedValue.php">
+      <file name="/home/erik/Sites/dom-orm/src/Encryption/EncryptedValue.php">
         <class name="DOM\ORM\Encryption\EncryptedValue" namespace="DOM\ORM\Encryption">
           <metrics complexity="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
         </class>
@@ -553,7 +556,7 @@
         <line num="23" type="stmt" count="0"/>
         <metrics loc="25" ncloc="15" classes="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Encryption/EncryptionService.php">
+      <file name="/home/erik/Sites/dom-orm/src/Encryption/EncryptionService.php">
         <class name="DOM\ORM\Encryption\EncryptionService" namespace="DOM\ORM\Encryption">
           <metrics complexity="11" methods="5" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="45" coveredstatements="39" elements="50" coveredelements="40"/>
         </class>
@@ -611,15 +614,15 @@
       </file>
     </package>
     <package name="DOM\ORM\Entity">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Entity/AbstractEntity.php">
+      <file name="/home/erik/Sites/dom-orm/src/Entity/AbstractEntity.php">
         <class name="DOM\ORM\Entity\AbstractEntity" namespace="DOM\ORM\Entity">
           <metrics complexity="10" methods="10" coveredmethods="9" conditionals="0" coveredconditionals="0" statements="15" coveredstatements="14" elements="25" coveredelements="23"/>
         </class>
-        <line num="29" type="method" name="__construct" visibility="public" complexity="1" crap="1" count="101"/>
-        <line num="31" type="stmt" count="101"/>
-        <line num="32" type="stmt" count="101"/>
-        <line num="35" type="method" name="getId" visibility="public" complexity="1" crap="1" count="38"/>
-        <line num="37" type="stmt" count="38"/>
+        <line num="29" type="method" name="__construct" visibility="public" complexity="1" crap="1" count="102"/>
+        <line num="31" type="stmt" count="102"/>
+        <line num="32" type="stmt" count="102"/>
+        <line num="35" type="method" name="getId" visibility="public" complexity="1" crap="1" count="39"/>
+        <line num="37" type="stmt" count="39"/>
         <line num="40" type="method" name="setId" visibility="public" complexity="1" crap="1" count="53"/>
         <line num="42" type="stmt" count="53"/>
         <line num="44" type="stmt" count="53"/>
@@ -642,18 +645,18 @@
         <line num="85" type="stmt" count="0"/>
         <metrics loc="88" ncloc="85" classes="1" methods="10" coveredmethods="9" conditionals="0" coveredconditionals="0" statements="15" coveredstatements="14" elements="25" coveredelements="23"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Entity/Data.php">
+      <file name="/home/erik/Sites/dom-orm/src/Entity/Data.php">
         <class name="DOM\ORM\Entity\Data" namespace="DOM\ORM\Entity">
           <metrics complexity="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
         </class>
         <metrics loc="26" ncloc="17" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
       </file>
     </package>
-    <file name="/home/erik-poehler/Sites/dom-orm/src/Entity/EntityInterface.php">
+    <file name="/home/erik/Sites/dom-orm/src/Entity/EntityInterface.php">
       <metrics loc="25" ncloc="25" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
     </file>
     <package name="DOM\ORM\Mapping">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Mapping/EntityClassResolver.php">
+      <file name="/home/erik/Sites/dom-orm/src/Mapping/EntityClassResolver.php">
         <class name="DOM\ORM\Mapping\EntityClassResolver" namespace="DOM\ORM\Mapping">
           <metrics complexity="12" methods="4" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="24" coveredstatements="18" elements="28" coveredelements="20"/>
         </class>
@@ -687,13 +690,13 @@
         <line num="92" type="stmt" count="0"/>
         <metrics loc="95" ncloc="70" classes="1" methods="4" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="24" coveredstatements="18" elements="28" coveredelements="20"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Mapping/Exclude.php">
+      <file name="/home/erik/Sites/dom-orm/src/Mapping/Exclude.php">
         <class name="DOM\ORM\Mapping\Exclude" namespace="DOM\ORM\Mapping">
           <metrics complexity="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
         </class>
         <metrics loc="17" ncloc="11" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Mapping/Fragment.php">
+      <file name="/home/erik/Sites/dom-orm/src/Mapping/Fragment.php">
         <class name="DOM\ORM\Mapping\Fragment" namespace="DOM\ORM\Mapping">
           <metrics complexity="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
         </class>
@@ -701,7 +704,7 @@
         <line num="20" type="stmt" count="34"/>
         <metrics loc="22" ncloc="22" classes="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Mapping/FragmentMap.php">
+      <file name="/home/erik/Sites/dom-orm/src/Mapping/FragmentMap.php">
         <class name="DOM\ORM\Mapping\FragmentMap" namespace="DOM\ORM\Mapping">
           <metrics complexity="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
         </class>
@@ -709,7 +712,7 @@
         <line num="38" type="stmt" count="3"/>
         <metrics loc="40" ncloc="15" classes="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Mapping/Group.php">
+      <file name="/home/erik/Sites/dom-orm/src/Mapping/Group.php">
         <class name="DOM\ORM\Mapping\Group" namespace="DOM\ORM\Mapping">
           <metrics complexity="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
         </class>
@@ -717,7 +720,7 @@
         <line num="21" type="stmt" count="10"/>
         <metrics loc="23" ncloc="20" classes="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Mapping/Item.php">
+      <file name="/home/erik/Sites/dom-orm/src/Mapping/Item.php">
         <class name="DOM\ORM\Mapping\Item" namespace="DOM\ORM\Mapping">
           <metrics complexity="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
         </class>
@@ -725,19 +728,19 @@
         <line num="17" type="stmt" count="32"/>
         <metrics loc="19" ncloc="16" classes="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Mapping/Root.php">
+      <file name="/home/erik/Sites/dom-orm/src/Mapping/Root.php">
         <class name="DOM\ORM\Mapping\Root" namespace="DOM\ORM\Mapping">
           <metrics complexity="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
         </class>
         <metrics loc="12" ncloc="12" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Mapping/Sensitive.php">
+      <file name="/home/erik/Sites/dom-orm/src/Mapping/Sensitive.php">
         <class name="DOM\ORM\Mapping\Sensitive" namespace="DOM\ORM\Mapping">
           <metrics complexity="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
         </class>
         <metrics loc="17" ncloc="11" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Mapping/UniqueConstraint.php">
+      <file name="/home/erik/Sites/dom-orm/src/Mapping/UniqueConstraint.php">
         <class name="DOM\ORM\Mapping\UniqueConstraint" namespace="DOM\ORM\Mapping">
           <metrics complexity="1" methods="1" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="0" elements="2" coveredelements="0"/>
         </class>
@@ -747,7 +750,7 @@
       </file>
     </package>
     <package name="DOM\ORM\Repository">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Repository/AbstractEntityRepository.php">
+      <file name="/home/erik/Sites/dom-orm/src/Repository/AbstractEntityRepository.php">
         <class name="DOM\ORM\Repository\AbstractEntityRepository" namespace="DOM\ORM\Repository">
           <metrics complexity="82" methods="15" coveredmethods="5" conditionals="0" coveredconditionals="0" statements="175" coveredstatements="86" elements="190" coveredelements="91"/>
         </class>
@@ -943,7 +946,7 @@
         <line num="416" type="stmt" count="1"/>
         <metrics loc="419" ncloc="358" classes="1" methods="15" coveredmethods="5" conditionals="0" coveredconditionals="0" statements="175" coveredstatements="86" elements="190" coveredelements="91"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Repository/EntityRepository.php">
+      <file name="/home/erik/Sites/dom-orm/src/Repository/EntityRepository.php">
         <class name="DOM\ORM\Repository\EntityRepository" namespace="DOM\ORM\Repository">
           <metrics complexity="2" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="4" coveredstatements="4" elements="5" coveredelements="5"/>
         </class>
@@ -954,7 +957,7 @@
         <line num="16" type="stmt" count="6"/>
         <metrics loc="19" ncloc="19" classes="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="4" coveredstatements="4" elements="5" coveredelements="5"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Repository/LazyCollection.php">
+      <file name="/home/erik/Sites/dom-orm/src/Repository/LazyCollection.php">
         <class name="DOM\ORM\Repository\LazyCollection" namespace="DOM\ORM\Repository">
           <metrics complexity="26" methods="12" coveredmethods="11" conditionals="0" coveredconditionals="0" statements="52" coveredstatements="50" elements="64" coveredelements="61"/>
         </class>
@@ -1025,11 +1028,11 @@
         <metrics loc="197" ncloc="147" classes="1" methods="12" coveredmethods="11" conditionals="0" coveredconditionals="0" statements="52" coveredstatements="50" elements="64" coveredelements="61"/>
       </file>
     </package>
-    <file name="/home/erik-poehler/Sites/dom-orm/src/Repository/EntityRepositoryInterface.php">
+    <file name="/home/erik/Sites/dom-orm/src/Repository/EntityRepositoryInterface.php">
       <metrics loc="34" ncloc="22" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
     </file>
     <package name="DOM\ORM\Serializer\Encoder">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Serializer/Encoder/SchemaDecoder.php">
+      <file name="/home/erik/Sites/dom-orm/src/Serializer/Encoder/SchemaDecoder.php">
         <class name="DOM\ORM\Serializer\Encoder\SchemaDecoder" namespace="DOM\ORM\Serializer\Encoder">
           <metrics complexity="29" methods="7" coveredmethods="5" conditionals="0" coveredconditionals="0" statements="74" coveredstatements="66" elements="81" coveredelements="71"/>
         </class>
@@ -1116,7 +1119,7 @@
         <line num="162" type="stmt" count="3"/>
         <metrics loc="165" ncloc="144" classes="1" methods="7" coveredmethods="5" conditionals="0" coveredconditionals="0" statements="74" coveredstatements="66" elements="81" coveredelements="71"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Serializer/Encoder/SchemaEncoder.php">
+      <file name="/home/erik/Sites/dom-orm/src/Serializer/Encoder/SchemaEncoder.php">
         <class name="DOM\ORM\Serializer\Encoder\SchemaEncoder" namespace="DOM\ORM\Serializer\Encoder">
           <metrics complexity="38" methods="8" coveredmethods="5" conditionals="0" coveredconditionals="0" statements="105" coveredstatements="96" elements="113" coveredelements="101"/>
         </class>
@@ -1236,14 +1239,14 @@
         <metrics loc="222" ncloc="197" classes="1" methods="8" coveredmethods="5" conditionals="0" coveredconditionals="0" statements="105" coveredstatements="96" elements="113" coveredelements="101"/>
       </file>
     </package>
-    <file name="/home/erik-poehler/Sites/dom-orm/src/Serializer/Encoder/SchemaDecoderInterface.php">
+    <file name="/home/erik/Sites/dom-orm/src/Serializer/Encoder/SchemaDecoderInterface.php">
       <metrics loc="13" ncloc="10" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
     </file>
-    <file name="/home/erik-poehler/Sites/dom-orm/src/Serializer/Encoder/SchemaEncoderInterface.php">
+    <file name="/home/erik/Sites/dom-orm/src/Serializer/Encoder/SchemaEncoderInterface.php">
       <metrics loc="13" ncloc="10" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
     </file>
     <package name="DOM\ORM\Serializer\Normalizer">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Serializer/Normalizer/SchemaDenormalizer.php">
+      <file name="/home/erik/Sites/dom-orm/src/Serializer/Normalizer/SchemaDenormalizer.php">
         <class name="DOM\ORM\Serializer\Normalizer\SchemaDenormalizer" namespace="DOM\ORM\Serializer\Normalizer">
           <metrics complexity="82" methods="13" coveredmethods="10" conditionals="0" coveredconditionals="0" statements="161" coveredstatements="157" elements="174" coveredelements="167"/>
         </class>
@@ -1423,7 +1426,7 @@
         <line num="395" type="stmt" count="11"/>
         <metrics loc="398" ncloc="351" classes="1" methods="13" coveredmethods="10" conditionals="0" coveredconditionals="0" statements="161" coveredstatements="157" elements="174" coveredelements="167"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Serializer/Normalizer/SchemaNormalizer.php">
+      <file name="/home/erik/Sites/dom-orm/src/Serializer/Normalizer/SchemaNormalizer.php">
         <class name="DOM\ORM\Serializer\Normalizer\SchemaNormalizer" namespace="DOM\ORM\Serializer\Normalizer">
           <metrics complexity="45" methods="7" coveredmethods="4" conditionals="0" coveredconditionals="0" statements="103" coveredstatements="85" elements="110" coveredelements="89"/>
         </class>
@@ -1541,7 +1544,7 @@
       </file>
     </package>
     <package name="DOM\ORM\Serializer">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Serializer/SchemaSerializer.php">
+      <file name="/home/erik/Sites/dom-orm/src/Serializer/SchemaSerializer.php">
         <class name="DOM\ORM\Serializer\SchemaSerializer" namespace="DOM\ORM\Serializer">
           <metrics complexity="8" methods="8" coveredmethods="8" conditionals="0" coveredconditionals="0" statements="10" coveredstatements="10" elements="18" coveredelements="18"/>
         </class>
@@ -1567,7 +1570,7 @@
       </file>
     </package>
     <package name="DOM\ORM\Storage">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Storage/ChunkStore.php">
+      <file name="/home/erik/Sites/dom-orm/src/Storage/ChunkStore.php">
         <class name="DOM\ORM\Storage\ChunkStore" namespace="DOM\ORM\Storage">
           <metrics complexity="38" methods="14" coveredmethods="14" conditionals="0" coveredconditionals="0" statements="69" coveredstatements="69" elements="83" coveredelements="83"/>
         </class>
@@ -1656,7 +1659,7 @@
         <line num="251" type="stmt" count="40"/>
         <metrics loc="254" ncloc="174" classes="1" methods="14" coveredmethods="14" conditionals="0" coveredconditionals="0" statements="69" coveredstatements="69" elements="83" coveredelements="83"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Storage/Hydrator.php">
+      <file name="/home/erik/Sites/dom-orm/src/Storage/Hydrator.php">
         <class name="DOM\ORM\Storage\Hydrator" namespace="DOM\ORM\Storage">
           <metrics complexity="18" methods="5" coveredmethods="3" conditionals="0" coveredconditionals="0" statements="41" coveredstatements="33" elements="46" coveredelements="36"/>
         </class>
@@ -1708,7 +1711,7 @@
         <line num="131" type="stmt" count="1"/>
         <metrics loc="134" ncloc="103" classes="1" methods="5" coveredmethods="3" conditionals="0" coveredconditionals="0" statements="41" coveredstatements="33" elements="46" coveredelements="36"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Storage/HydratorGenerator.php">
+      <file name="/home/erik/Sites/dom-orm/src/Storage/HydratorGenerator.php">
         <class name="DOM\ORM\Storage\HydratorGenerator" namespace="DOM\ORM\Storage">
           <metrics complexity="49" methods="8" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="154" coveredstatements="120" elements="162" coveredelements="122"/>
         </class>
@@ -1876,7 +1879,7 @@
         <line num="335" type="stmt" count="0"/>
         <metrics loc="338" ncloc="260" classes="1" methods="8" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="154" coveredstatements="120" elements="162" coveredelements="122"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Storage/InMemoryFilesystemAdapter.php">
+      <file name="/home/erik/Sites/dom-orm/src/Storage/InMemoryFilesystemAdapter.php">
         <class name="DOM\ORM\Storage\InMemoryFilesystemAdapter" namespace="DOM\ORM\Storage">
           <metrics complexity="55" methods="21" coveredmethods="15" conditionals="0" coveredconditionals="0" statements="145" coveredstatements="137" elements="166" coveredelements="152"/>
         </class>
@@ -2048,7 +2051,7 @@
         <line num="342" type="stmt" count="14"/>
         <metrics loc="345" ncloc="314" classes="1" methods="21" coveredmethods="15" conditionals="0" coveredconditionals="0" statements="145" coveredstatements="137" elements="166" coveredelements="152"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Storage/InMemoryPathHelper.php">
+      <file name="/home/erik/Sites/dom-orm/src/Storage/InMemoryPathHelper.php">
         <class name="DOM\ORM\Storage\InMemoryPathHelper" namespace="DOM\ORM\Storage">
           <metrics complexity="23" methods="6" coveredmethods="3" conditionals="0" coveredconditionals="0" statements="39" coveredstatements="35" elements="45" coveredelements="38"/>
         </class>
@@ -2099,7 +2102,7 @@
         <line num="104" type="stmt" count="3"/>
         <metrics loc="107" ncloc="95" classes="1" methods="6" coveredmethods="3" conditionals="0" coveredconditionals="0" statements="39" coveredstatements="35" elements="45" coveredelements="38"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Storage/QueryCache.php">
+      <file name="/home/erik/Sites/dom-orm/src/Storage/QueryCache.php">
         <class name="DOM\ORM\Storage\QueryCache" namespace="DOM\ORM\Storage">
           <metrics complexity="119" methods="22" coveredmethods="12" conditionals="0" coveredconditionals="0" statements="313" coveredstatements="282" elements="335" coveredelements="294"/>
         </class>
@@ -2440,7 +2443,7 @@
         <line num="796" type="stmt" count="4"/>
         <metrics loc="799" ncloc="585" classes="1" methods="22" coveredmethods="12" conditionals="0" coveredconditionals="0" statements="313" coveredstatements="282" elements="335" coveredelements="294"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Storage/StorageService.php">
+      <file name="/home/erik/Sites/dom-orm/src/Storage/StorageService.php">
         <class name="DOM\ORM\Storage\StorageService" namespace="DOM\ORM\Storage">
           <metrics complexity="35" methods="12" coveredmethods="9" conditionals="0" coveredconditionals="0" statements="77" coveredstatements="68" elements="89" coveredelements="77"/>
         </class>
@@ -2536,7 +2539,7 @@
         <metrics loc="218" ncloc="178" classes="1" methods="12" coveredmethods="9" conditionals="0" coveredconditionals="0" statements="77" coveredstatements="68" elements="89" coveredelements="77"/>
       </file>
     </package>
-    <file name="/home/erik-poehler/Sites/dom-orm/src/Storage/HydratorFunctions.php">
+    <file name="/home/erik/Sites/dom-orm/src/Storage/HydratorFunctions.php">
       <line num="17" type="stmt" count="1"/>
       <line num="24" type="stmt" count="17"/>
       <line num="25" type="stmt" count="17"/>
@@ -2580,7 +2583,7 @@
       <metrics loc="114" ncloc="81" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="40" coveredstatements="37" elements="40" coveredelements="37"/>
     </file>
     <package name="DOM\ORM\Traits">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Traits/AttributeResolverTrait.php">
+      <file name="/home/erik/Sites/dom-orm/src/Traits/AttributeResolverTrait.php">
         <class name="DOM\ORM\Traits\AttributeResolverTrait" namespace="DOM\ORM\Traits">
           <metrics complexity="45" methods="12" coveredmethods="6" conditionals="0" coveredconditionals="0" statements="102" coveredstatements="94" elements="114" coveredelements="100"/>
         </class>
@@ -2700,7 +2703,7 @@
         <line num="301" type="stmt" count="26"/>
         <metrics loc="304" ncloc="233" classes="1" methods="12" coveredmethods="6" conditionals="0" coveredconditionals="0" statements="102" coveredstatements="94" elements="114" coveredelements="100"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Traits/EntityManagerTrait.php">
+      <file name="/home/erik/Sites/dom-orm/src/Traits/EntityManagerTrait.php">
         <class name="DOM\ORM\Traits\EntityManagerTrait" namespace="DOM\ORM\Traits">
           <metrics complexity="50" methods="14" coveredmethods="6" conditionals="0" coveredconditionals="0" statements="121" coveredstatements="96" elements="135" coveredelements="102"/>
         </class>
@@ -2843,7 +2846,7 @@
       </file>
     </package>
     <package name="DOM\ORM\Vcs">
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Vcs/GitAdapter.php">
+      <file name="/home/erik/Sites/dom-orm/src/Vcs/GitAdapter.php">
         <class name="DOM\ORM\Vcs\GitAdapter" namespace="DOM\ORM\Vcs">
           <metrics complexity="7" methods="5" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="14" coveredstatements="3" elements="19" coveredelements="5"/>
         </class>
@@ -2868,7 +2871,7 @@
         <line num="46" type="stmt" count="0"/>
         <metrics loc="49" ncloc="49" classes="1" methods="5" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="14" coveredstatements="3" elements="19" coveredelements="5"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Vcs/HgAdapter.php">
+      <file name="/home/erik/Sites/dom-orm/src/Vcs/HgAdapter.php">
         <class name="DOM\ORM\Vcs\HgAdapter" namespace="DOM\ORM\Vcs">
           <metrics complexity="14" methods="6" coveredmethods="3" conditionals="0" coveredconditionals="0" statements="53" coveredstatements="50" elements="59" coveredelements="53"/>
         </class>
@@ -2933,7 +2936,7 @@
         <line num="104" type="stmt" count="2"/>
         <metrics loc="107" ncloc="101" classes="1" methods="6" coveredmethods="3" conditionals="0" coveredconditionals="0" statements="53" coveredstatements="50" elements="59" coveredelements="53"/>
       </file>
-      <file name="/home/erik-poehler/Sites/dom-orm/src/Vcs/VcsService.php">
+      <file name="/home/erik/Sites/dom-orm/src/Vcs/VcsService.php">
         <class name="DOM\ORM\Vcs\VcsService" namespace="DOM\ORM\Vcs">
           <metrics complexity="15" methods="4" coveredmethods="3" conditionals="0" coveredconditionals="0" statements="36" coveredstatements="35" elements="40" coveredelements="38"/>
         </class>
@@ -2980,10 +2983,10 @@
         <metrics loc="118" ncloc="92" classes="1" methods="4" coveredmethods="3" conditionals="0" coveredconditionals="0" statements="36" coveredstatements="35" elements="40" coveredelements="38"/>
       </file>
     </package>
-    <file name="/home/erik-poehler/Sites/dom-orm/src/Vcs/VcsAdapterInterface.php">
+    <file name="/home/erik/Sites/dom-orm/src/Vcs/VcsAdapterInterface.php">
       <metrics loc="29" ncloc="17" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="0" coveredstatements="0" elements="0" coveredelements="0"/>
     </file>
-    <file name="/home/erik-poehler/Sites/dom-orm/src/helpers.php">
+    <file name="/home/erik/Sites/dom-orm/src/helpers.php">
       <line num="12" type="stmt" count="53"/>
       <line num="13" type="stmt" count="53"/>
       <line num="14" type="stmt" count="53"/>
@@ -3115,6 +3118,6 @@
       <line num="243" type="stmt" count="1"/>
       <metrics loc="245" ncloc="221" classes="0" methods="0" coveredmethods="0" conditionals="0" coveredconditionals="0" statements="129" coveredstatements="128" elements="129" coveredelements="128"/>
     </file>
-    <metrics files="49" loc="6824" ncloc="5619" classes="41" methods="259" coveredmethods="159" conditionals="0" coveredconditionals="0" statements="2551" coveredstatements="2118" elements="2810" coveredelements="2277"/>
+    <metrics files="49" loc="6830" ncloc="5625" classes="41" methods="259" coveredmethods="159" conditionals="0" coveredconditionals="0" statements="2554" coveredstatements="2120" elements="2813" coveredelements="2279"/>
   </project>
 </coverage>

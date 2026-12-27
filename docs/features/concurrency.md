@@ -54,8 +54,13 @@ Use one of these patterns when running against remote storage:
 ## Built-in in-memory adapter
 
 When using `DOM\\ORM\\Storage\\InMemoryFilesystemAdapter`, XML is kept only in PHP process memory.
-The adapter **never writes to disk** — the "file" only exists as a string in memory. It is a
+The adapter **never writes the XML to disk** — the "file" only exists as a string in memory. It is a
 scratchpad for a unit of work, not a persistent store: you load, operate, and flush it yourself.
+
+Caveat: with the default `auto` hydrator, compiled hydrator cache files may still be written
+under `<location>/generated` (derived from the adapter location, not from the in-memory store).
+Set the hydrator to `reflection` to guarantee zero disk writes:
+`DOM_ORM_HYDRATOR=reflection`, or `'hydrator' => 'reflection'` in `config/dom-orm.php`.
 
 The intended workflow:
 

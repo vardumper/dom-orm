@@ -47,16 +47,39 @@ class Tag extends AbstractEntity
 {
     public function __construct(
         #[ORM\Fragment]
-        private string $name
+        private string $name,
+        ?string $id = null,
+        ?\DateTimeInterface $createdAt = null
     ) {
-        parent::__construct();
+        parent::__construct($id, $createdAt);
+    }
+
+    public function getName(): string
+    {
+        return $this->name;
+    }
+
+    public function setName(string $name): static
+    {
+        $this->name = $name;
+
+        return $this;
     }
 }
 ```
 Persistence:
 ```php
 use DOM\ORM\Traits\EntityManagerTrait;
-$this->persist(new Tag('Tagname'));
+
+class TagService
+{
+    use EntityManagerTrait;
+
+    public function addTag(string $name): void
+    {
+        $this->persist(new Tag($name));
+    }
+}
 ```
 Storage:
 ```xml
@@ -67,12 +90,15 @@ Storage:
 ```
 Query (and hydrate):
 ```php
+use DOM\ORM\Repository\EntityRepository;
+
 $tag = (new EntityRepository(Tag::class))->findOneBy(['name' => 'Tagname']);
 echo $tag->getName();
 ```
 
+A complete, runnable version of this example lives in [`examples/tag-example.php`](examples/tag-example.php) and is verified by CI.
 
-## Documenation
+## Documentation
 
 Extensive Documentation has been made [available here](https://vardumper.github.io/dom-orm/).
 

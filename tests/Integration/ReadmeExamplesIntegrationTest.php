@@ -17,6 +17,11 @@ final class ReadmeExampleService
     {
         $this->persist(new Tag($name, $id));
     }
+
+    public function addTagWithoutId(string $name): void
+    {
+        $this->persist(new Tag($name));
+    }
 }
 
 function readmeStorageFile(): string
@@ -86,6 +91,19 @@ it('covers README persist and repository query flow end-to-end', function (): vo
     expect($singleByIdCriteria)->toBeInstanceOf(Tag::class);
     /** @var Tag $singleByIdCriteria */
     expect($singleByIdCriteria->getName())->toBe("Gamma's Tag");
+})->group('integration');
+
+it('covers README persist flow with a generated id', function (): void {
+    $service = new ReadmeExampleService();
+    $service->addTagWithoutId('Generated');
+
+    $found = (new EntityRepository(Tag::class))->findOneBy([
+        'name' => 'Generated',
+    ]);
+
+    expect($found)->toBeInstanceOf(Tag::class);
+    /** @var Tag $found */
+    expect($found->getId())->toMatch('/^[0-9a-f]{32}$/');
 })->group('integration');
 
 it('covers README raw DOMXPath and DOMDocument querying examples', function (): void {

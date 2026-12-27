@@ -45,6 +45,9 @@ benchmarks/
 /demos/blog/storage/data.xml.seed
 /demos/blog/storage/reset-timestamp
 
+# --- Local PHP extensions (e.g. extracted xdebug/pcov, no root required) ---
+.php-ext/
+
 # --- Docs build artifacts (VitePress) ---
 docs/.vitepress/cache/
 docs/.vitepress/dist/

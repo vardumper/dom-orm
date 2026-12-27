@@ -6,7 +6,13 @@ use Tests\Fixtures\Tag;
 
 it('generates a uuid hex id when constructed without id argument', function (): void {
     $tag = new Tag('Test');
-    expect($tag->getId())->toBeString()->toHaveLength(32);
+    expect($tag->getId())->toBeString()->toHaveLength(32)->toMatch('/^[0-9a-f]{32}$/');
+});
+
+it('generates unique ids for entities constructed without id argument', function (): void {
+    $first = new Tag('First');
+    $second = new Tag('Second');
+    expect($first->getId())->not->toBe($second->getId());
 });
 
 it('uses provided id when given', function (): void {

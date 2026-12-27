@@ -40,7 +40,10 @@ To change the location, configure a Flysystem adapter. Be aware that concurrency
 ```
 
 To keep XML only in process memory (no disk write), use the built-in in-memory adapter.
-It never writes to disk — you load, operate and flush the XML yourself; see
+The XML itself is never written to disk — you load, operate and flush it yourself. One caveat:
+with the default `auto` hydrator, compiled hydrator cache files may still be written under
+`<location>/generated`. To guarantee zero disk writes, set the hydrator to `reflection`
+(`DOM_ORM_HYDRATOR=reflection`, or `'hydrator' => 'reflection'` in `config/dom-orm.php`); see
 [Concurrency → Built-in in-memory adapter](/features/concurrency.html#built-in-in-memory-adapter)
 for the intended workflow:
 

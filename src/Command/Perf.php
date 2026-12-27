@@ -255,7 +255,7 @@ class Perf
 
         /** Cold read: first query in the process includes loading + parsing the XML. */
         $t2 = \hrtime(true);
-        $all = $repo->findAll();
+        $repo->findAll();
         $findAllMs = (\hrtime(true) - $t2) / 1_000_000;
 
         $findTimes = self::timedMany($lookupIds, static fn (string $id): mixed => $repo->find($id));
@@ -298,7 +298,11 @@ class Perf
                 }
             }
             if (\is_dir($storageDir)) {
-                @\rmdir($storageDir);
+                $entries = \scandir($storageDir);
+
+                if (\is_array($entries) && \count($entries) === 2) {
+                    \rmdir($storageDir);
+                }
             }
 
             if ($useInMemory) {
@@ -307,9 +311,11 @@ class Perf
         }
 
         /** Restore the previous config (or remove the temp one). */
+        $configExistsNow = \file_exists($configFile);
+
         if ($prevConfig !== null) {
             \file_put_contents($configFile, $prevConfig);
-        } elseif (\file_exists($configFile)) {
+        } elseif ($configExistsNow) {
             \unlink($configFile);
         }
 

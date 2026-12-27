@@ -8,9 +8,33 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Full per-release details (with commit links) are available on the
 [GitHub releases page](https://github.com/vardumper/dom-orm/releases).
 
-## [Unreleased]
+## [1.5.7](https://github.com/vardumper/dom-orm/releases/tag/v1.5.7) - 2026-12-27
+
+### Fixed
+
+- Creating an entity without an explicit ID crashed with `ramsey/uuid` 4.x:
+  `Uuid::uuid4()->getHex()` returns a `Hexadecimal` object there (a string in
+  3.x), which cannot be assigned to the `string $id` property. The result is
+  now cast to string, preserving the 32-character hex ID format on both
+  majors. Regression tests cover format and uniqueness.
+- README TLDR example: the `Tag` entity now has `getName()`/`setName()`,
+  `persist()` is shown inside a service class using `EntityManagerTrait`, and
+  the `EntityRepository` import is included. The example is verified by CI
+  via `examples/tag-example.php`.
+- Documentation: the in-memory adapter never writes the XML to disk, but the
+  default `auto` hydrator may still write compiled hydrator cache files under
+  `<location>/generated`. Get Started and Concurrency now state this and
+  document `DOM_ORM_HYDRATOR=reflection` / `'hydrator' => 'reflection'` for
+  zero disk writes.
 
 ### Changed
+
+- CI now runs the Pest suite on PHP 8.3–8.6 and PHPStan, ECS and PHPMD on
+  PHP 8.6, plus `composer audit` (failing only on critical/high advisories).
+  The PHP requirement is widened to `>=8.3 <8.7` (supporting 8.6, as the
+  README already claimed).
+- Removed committed VitePress `cache/` and `dist/` build artifacts from the
+  repository; they are now gitignored.
 
 - Demos now self-build the query cache (chunked store + compiled hydrator
   mappers) on the first request after a fresh deploy. No CLI step is needed:
