@@ -8,6 +8,15 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Full per-release details (with commit links) are available on the
 [GitHub releases page](https://github.com/vardumper/dom-orm/releases).
 
+## [Unreleased]
+
+### Fixed
+
+- The Dependency-Track badge URLs in the README and docs home page embedded
+  an API key unnecessarily — the badge endpoint renders without one. The key
+  is removed from both files. The key itself was already public in git
+  history and should be rotated in Dependency-Track.
+
 ## [1.5.8](https://github.com/vardumper/dom-orm/releases/tag/v1.5.8) - 2026-12-27
 
 ### Fixed
