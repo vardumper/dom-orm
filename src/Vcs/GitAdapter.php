@@ -15,7 +15,7 @@ final class GitAdapter implements VcsAdapterInterface
 
     public function checkInstalled(): bool
     {
-        $result = @\shell_exec(\escapeshellarg($this->binary) . ' --version 2>&1');
+        $result = \shell_exec(\escapeshellarg($this->binary) . ' --version 2>&1');
 
         return $result !== null && \str_starts_with(\trim($result), $this->binary . ' version');
     }

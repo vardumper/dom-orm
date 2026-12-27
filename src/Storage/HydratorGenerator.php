@@ -67,7 +67,9 @@ final class HydratorGenerator
 
         if (!\rename($tmp, $path)) {
             if (!\copy($tmp, $path) || !\unlink($tmp)) {
-                @\unlink($tmp);
+                if (\file_exists($tmp)) {
+                    \unlink($tmp);
+                }
 
                 throw new \RuntimeException(\sprintf('Failed to write hydrator: %s', $path));
             }

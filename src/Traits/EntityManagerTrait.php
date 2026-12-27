@@ -113,7 +113,9 @@ trait EntityManagerTrait
 
             /** Upsert: replace the existing node if one with the same id already exists. */
             $existing = $this->xpath->query(\sprintf('//*[@id="%s"]', $entity->getId()));
-            if ($existing !== false && $existing->length > 0 && ($existingNode = $existing->item(0)) !== null) {
+            $existingNode = $existing !== false ? $existing->item(0) : null;
+
+            if ($existing !== false && $existing->length > 0 && $existingNode !== null) {
                 $existingNode->parentNode?->replaceChild($importedNode, $existingNode);
             } else {
                 $parent->appendChild($importedNode);

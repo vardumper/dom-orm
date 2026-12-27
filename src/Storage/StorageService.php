@@ -103,7 +103,7 @@ class StorageService
         if ($this->localLocation !== null) {
             $path = $this->localLocation . DIRECTORY_SEPARATOR . $this->filename;
             if (\is_file($path)) {
-                $info = @\stat($path);
+                $info = \stat($path);
                 if ($info !== false) {
                     return [
                         'size' => $info['size'],

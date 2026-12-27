@@ -123,7 +123,7 @@ final class LazyCollection implements \Countable, \IteratorAggregate
     public function all(): array
     {
         $result = [];
-        foreach ($this->ids as $i => $id) {
+        foreach (\array_keys($this->ids) as $i) {
             $entity = $this->get($i);
             if ($entity !== null) {
                 $result[] = $entity;
@@ -149,7 +149,7 @@ final class LazyCollection implements \Countable, \IteratorAggregate
     public function map(callable $callback): array
     {
         $result = [];
-        foreach ($this->ids as $i => $id) {
+        foreach (\array_keys($this->ids) as $i) {
             $entity = $this->get($i);
             if ($entity !== null) {
                 $result[] = $callback($entity);
